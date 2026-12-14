@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/wlp2">
+
+    <ImageButton
+        android:id="@+id/closela"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_margin="16dp"
+        android:background="@null"
+        android:contentDescription="closebtn"
+        android:src="@drawable/baseline_close_24"
+        android:layout_gravity="right"
+        android:onClick="closeResetPasswordPage" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enter User Email To Assign Them Into Caretaker"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:fontFamily="@font/poppinsbold"
+        android:textAlignment="center"
+        android:textSize="24sp"
+        android:layout_marginTop="100sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/emailEditText"
+        android:layout_width="375sp"
+        android:layout_height="60sp"
+        android:layout_marginTop="70sp"
+        android:textColorHint="@color/white"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/white"
+        android:hint="Enter User Email" />
+
+    <TextView
+        android:id="@+id/reset_message"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textSize="18sp"
+        android:textColor="@color/white"/>
+
+
+    <Button
+        android:id="@+id/btnAssign"
+        android:layout_width="240dp"
+        android:layout_gravity="center"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20sp"
+        android:textSize="16sp"
+        android:background="@drawable/btn1"
+        android:text="Assign As Caretaker"
+        android:textColor="@color/white" />
+
+</LinearLayout>

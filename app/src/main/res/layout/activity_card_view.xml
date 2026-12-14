@@ -1,0 +1,166 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/wlpp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/imgPatient"
+            android:layout_width="170dp"
+            android:layout_height="170dp"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="190dp"
+            android:scaleType="centerCrop" />
+
+        <TextView
+            android:id="@+id/labelFullname"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/imgPatient"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="58dp"
+            android:layout_marginTop="55dp"
+            android:fontFamily="@font/poppinsbold"
+            android:shadowColor="@color/white"
+            android:shadowDx="2"
+            android:shadowDy="4"
+            android:shadowRadius="5"
+            android:text="Fullname:"
+            android:textAlignment="center"
+            android:textColor="@color/white"
+            android:textSize="23sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtFullname"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/imgPatient"
+            android:layout_marginStart="7dp"
+            android:layout_marginTop="55dp"
+            android:layout_toEndOf="@+id/labelFullname"
+            android:fontFamily="@font/poppinsbold"
+            android:hint="fullname"
+            android:textAlignment="center"
+            android:textColor="@color/white"
+            android:textSize="23sp" />
+
+        <TextView
+            android:id="@+id/labelDisease"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txtFullname"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="89dp"
+            android:layout_marginTop="15dp"
+            android:shadowColor="@color/white"
+            android:shadowDx="2"
+            android:shadowDy="4"
+            android:shadowRadius="5"
+            android:text="Disease:"
+            android:textColor="@color/white"
+            android:textSize="23sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtDisease"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txtFullname"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="15dp"
+            android:layout_toEndOf="@+id/labelDisease"
+            android:fontFamily="@font/poppinsbold"
+            android:hint="disease"
+            android:textAlignment="center"
+            android:textColor="@color/white"
+            android:textSize="23sp" />
+
+        <TextView
+            android:id="@+id/labelAge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txtDisease"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="129dp"
+            android:layout_marginTop="16dp"
+            android:shadowColor="@color/white"
+            android:shadowDx="2"
+            android:shadowDy="4"
+            android:shadowRadius="5"
+            android:text="Age:"
+            android:textColor="@color/white"
+            android:textSize="23sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtAge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txtDisease"
+            android:layout_marginStart="7dp"
+            android:layout_marginTop="15dp"
+            android:layout_toEndOf="@+id/labelAge"
+            android:fontFamily="@font/poppinsbold"
+            android:hint="age"
+            android:textAlignment="center"
+            android:textColor="@color/white"
+            android:textSize="23sp" />
+
+        <TextView
+            android:id="@+id/labelIC"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txtAge"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="58dp"
+            android:layout_marginTop="15dp"
+            android:shadowColor="@color/white"
+            android:shadowDx="2"
+            android:shadowDy="4"
+            android:shadowRadius="5"
+            android:text="IC Number:"
+            android:textColor="@color/white"
+            android:textSize="23sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtIC"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txtAge"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="15dp"
+            android:layout_toEndOf="@+id/labelIC"
+            android:fontFamily="@font/poppinsbold"
+            android:hint="ic"
+            android:textAlignment="center"
+            android:textColor="@color/white"
+            android:textSize="23sp" />
+
+        <TextView
+            android:id="@+id/textView10"
+            android:layout_width="wrap_content"
+            android:layout_height="51dp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="96dp"
+            android:elevation="1000dp"
+            android:fontFamily="@font/poppinsbold"
+            android:shadowColor="@color/white"
+            android:shadowDx="2"
+            android:shadowDy="4"
+            android:shadowRadius="5"
+            android:text="Select User"
+            android:textAlignment="center"
+            android:textColor="@color/white"
+            android:textSize="35sp"
+            android:textStyle="bold" />
+
+    </RelativeLayout>
+
+</FrameLayout>
